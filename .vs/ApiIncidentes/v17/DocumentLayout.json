@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\desktop\\apiincidentes\\apiincidentes\\repositories\\incidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\repositories\\incidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\desktop\\apiincidentes\\apiincidentes\\controllers\\incidentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\controllers\\incidentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\desktop\\apiincidentes\\apiincidentes\\repositories\\interfaces\\iincidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\repositories\\interfaces\\iincidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\desktop\\apiincidentes\\apiincidentes\\services\\interfaces\\iincidenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\services\\interfaces\\iincidenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\desktop\\apiincidentes\\apiincidentes\\services\\catalogosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\services\\catalogosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\desktop\\apiincidentes\\apiincidentes\\controllers\\catalogoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\controllers\\catalogoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\desktop\\apiincidentes\\apiincidentes\\models\\dtos\\motivodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\dtos\\motivodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IIncidenteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
+              "ToolTip": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
+              "RelativeToolTip": "ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:45:29.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IncidenteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Repositories\\IncidenteRepository.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Repositories\\IncidenteRepository.cs",
+              "ToolTip": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Repositories\\IncidenteRepository.cs",
+              "RelativeToolTip": "ApiIncidentes\\Repositories\\IncidenteRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:27:20.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CatalogosController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Controllers\\CatalogosController.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Controllers\\CatalogosController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Controllers\\CatalogosController.cs",
+              "RelativeToolTip": "ApiIncidentes\\Controllers\\CatalogosController.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAApwJYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:26:29.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CatalogosService.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Services\\CatalogosService.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Services\\CatalogosService.cs",
+              "ToolTip": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Services\\CatalogosService.cs",
+              "RelativeToolTip": "ApiIncidentes\\Services\\CatalogosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:26:14.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MotivoDto.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
+              "ToolTip": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
+              "RelativeToolTip": "ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:45:15.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IncidentesController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Controllers\\IncidentesController.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Controllers\\IncidentesController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Controllers\\IncidentesController.cs",
+              "RelativeToolTip": "ApiIncidentes\\Controllers\\IncidentesController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:45:10.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IIncidenteService.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
+              "ToolTip": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
+              "RelativeToolTip": "ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:47:56.748Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

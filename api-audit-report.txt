@@ -1,0 +1,297 @@
+API INCIDENTES - AUDITORÃA DE PROYECTO (V2)
+Fecha: 2025-08-11 22:40:10
+RaÃ­z analizada: C:\Users\izakb\source\repos\ApiIncidentes
+
+
+====================================================================================================
+=  Entorno .NET (dotnet --info)
+====================================================================================================
+SDK DE .NET:
+ Version:           9.0.304
+ Commit:            f12f5f689e
+ Workload version:  9.0.300-manifests.f6623afb
+ MSBuild version:   17.14.16+5d8159c5f
+
+Entorno de tiempo de ejecuci+¦n:
+ OS Name:     Windows
+ OS Version:  10.0.26100
+ OS Platform: Windows
+ RID:         win-x64
+ Base Path:   C:\Program Files\dotnet\sdk\9.0.304\
+
+Cargas de trabajo de .NET instaladas:
+ [maui-windows]
+   Origen de la instalaci+¦n: VS 17.14.36301.6
+   Versi+¦n del manifiesto:    9.0.51/9.0.100
+   Ruta de acceso del manifiesto:       C:\Program Files\dotnet\sdk-manifests\9.0.100\microsoft.net.sdk.maui\9.0.51\WorkloadManifest.json
+   Tipo de instalaci+¦n:              Msi
+
+ [maccatalyst]
+   Origen de la instalaci+¦n: VS 17.14.36301.6
+   Versi+¦n del manifiesto:    18.5.9207/9.0.100
+   Ruta de acceso del manifiesto:       C:\Program Files\dotnet\sdk-manifests\9.0.100\microsoft.net.sdk.maccatalyst\18.5.9207\WorkloadManifest.json
+   Tipo de instalaci+¦n:              Msi
+
+ [android]
+   Origen de la instalaci+¦n: VS 17.14.36301.6
+   Versi+¦n del manifiesto:    35.0.78/9.0.100
+   Ruta de acceso del manifiesto:       C:\Program Files\dotnet\sdk-manifests\9.0.100\microsoft.net.sdk.android\35.0.78\WorkloadManifest.json
+   Tipo de instalaci+¦n:              Msi
+
+ [ios]
+   Origen de la instalaci+¦n: VS 17.14.36301.6
+   Versi+¦n del manifiesto:    18.5.9207/9.0.100
+   Ruta de acceso del manifiesto:       C:\Program Files\dotnet\sdk-manifests\9.0.100\microsoft.net.sdk.ios\18.5.9207\WorkloadManifest.json
+   Tipo de instalaci+¦n:              Msi
+
+ [wasm-tools]
+   Origen de la instalaci+¦n: VS 17.14.36301.6
+   Versi+¦n del manifiesto:    9.0.8/9.0.100
+   Ruta de acceso del manifiesto:       C:\Program Files\dotnet\sdk-manifests\9.0.100\microsoft.net.workload.mono.toolchain.current\9.0.8\WorkloadManifest.json
+   Tipo de instalaci+¦n:              Msi
+
+Configurado para usar loose manifests al instalar nuevos manifiestos.
+
+Host:
+  Version:      9.0.8
+  Architecture: x64
+  Commit:       aae90fa090
+
+.NET SDKs installed:
+  3.1.426 [C:\Program Files\dotnet\sdk]
+  5.0.416 [C:\Program Files\dotnet\sdk]
+  6.0.136 [C:\Program Files\dotnet\sdk]
+  6.0.428 [C:\Program Files\dotnet\sdk]
+  9.0.302 [C:\Program Files\dotnet\sdk]
+  9.0.304 [C:\Program Files\dotnet\sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.All 2.1.30 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.All]
+  Microsoft.AspNetCore.App 2.1.30 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 3.1.32 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 5.0.17 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 6.0.36 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 8.0.18 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 9.0.7 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 9.0.8 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 2.1.30 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.NETCore.App 3.1.32 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.NETCore.App 5.0.17 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.NETCore.App 6.0.36 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.NETCore.App 8.0.18 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.NETCore.App 8.0.19 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.NETCore.App 9.0.7 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.NETCore.App 9.0.8 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.WindowsDesktop.App 3.1.32 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+  Microsoft.WindowsDesktop.App 5.0.17 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+  Microsoft.WindowsDesktop.App 6.0.36 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+  Microsoft.WindowsDesktop.App 8.0.18 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+  Microsoft.WindowsDesktop.App 9.0.7 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+  Microsoft.WindowsDesktop.App 9.0.8 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+
+Other architectures found:
+  x86   [C:\Program Files (x86)\dotnet]
+    registered at [HKLM\SOFTWARE\dotnet\Setup\InstalledVersions\x86\InstallLocation]
+
+Environment variables:
+  Not set
+
+global.json file:
+  Not found
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download
+
+====================================================================================================
+=  SoluciÃ³n/Proyectos (.sln / .csproj encontrados)
+====================================================================================================
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln
+
+====================================================================================================
+=  Paquetes NuGet por proyecto
+====================================================================================================
+
+[Proyecto] C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj
+ - Dapper (2.1.66)
+ - Microsoft.AspNetCore.Authentication.JwtBearer (9.0.8)
+ - Microsoft.AspNetCore.OpenApi (9.0.7)
+ - Microsoft.VisualStudio.Azure.Containers.Tools.Targets (1.22.1)
+ - MySqlConnector (2.4.0)
+ - Swashbuckle (5.6.0)
+ - Swashbuckle.AspNetCore (9.0.3)
+ - Swashbuckle.AspNetCore.Swagger (9.0.3)
+
+====================================================================================================
+=  Ãrbol de directorios (solo .cs, .json, .sql)
+====================================================================================================
+.\ApiIncidentes\appsettings.Development.json
+.\ApiIncidentes\appsettings.json
+.\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.deps.json
+.\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.runtimeconfig.json
+.\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.staticwebassets.endpoints.json
+.\ApiIncidentes\bin\Debug\net9.0\appsettings.Development.json
+.\ApiIncidentes\bin\Debug\net9.0\appsettings.json
+.\ApiIncidentes\Controllers\AuthController.cs
+.\ApiIncidentes\Controllers\IncidentesController.cs
+.\ApiIncidentes\Converters\EmptyToNullStringConverter.cs
+.\ApiIncidentes\Models\Dtos\AuthResponse.cs
+.\ApiIncidentes\Models\Dtos\DatosGeneralesDto.cs
+.\ApiIncidentes\Models\Dtos\DescripcionHechosDto.cs
+.\ApiIncidentes\Models\Dtos\IncidenteRequest.cs
+.\ApiIncidentes\Models\Dtos\InformacionPrincipalDto.cs
+.\ApiIncidentes\Models\Dtos\LoginRequest.cs
+.\ApiIncidentes\Models\Dtos\MotivoDto.cs
+.\ApiIncidentes\Models\Dtos\RefreshRequest.cs
+.\ApiIncidentes\Models\Dtos\UbicacionDto.cs
+.\ApiIncidentes\Models\IncidenteResult.cs
+.\ApiIncidentes\Models\JwtSettings.cs
+.\ApiIncidentes\obj\ApiIncidentes.csproj.nuget.dgspec.json
+.\ApiIncidentes\obj\Debug\net9.0\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+.\ApiIncidentes\obj\Debug\net9.0\ApiEndpoints.json
+.\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.AssemblyInfo.cs
+.\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.GlobalUsings.g.cs
+.\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.MvcApplicationPartsAssemblyInfo.cs
+.\ApiIncidentes\obj\Debug\net9.0\EndpointInfo\ApiIncidentes.json
+.\ApiIncidentes\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+.\ApiIncidentes\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+.\ApiIncidentes\obj\Debug\net9.0\rpswa.dswa.cache.json
+.\ApiIncidentes\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+.\ApiIncidentes\obj\Debug\net9.0\staticwebassets.build.json
+.\ApiIncidentes\obj\project.assets.json
+.\ApiIncidentes\Program.cs
+.\ApiIncidentes\Properties\launchSettings.json
+.\ApiIncidentes\Repositories\IncidenteRepository.cs
+.\ApiIncidentes\Repositories\Interfaces\IIncidenteRepository.cs
+.\ApiIncidentes\Services\Implementations\TokenService.cs
+.\ApiIncidentes\Services\IncidenteService.cs
+.\ApiIncidentes\Services\Interfaces\IIncidenteService.cs
+.\ApiIncidentes\Services\Interfaces\ITokenService.cs
+.\ApiIncidentes\Services\MySqlConnectionFactory.cs
+
+====================================================================================================
+=  Namespaces y tipos (clases / interfaces) detectados
+====================================================================================================
+ApiIncidentes.Controllers :: AuthController (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Controllers\AuthController.cs
+ApiIncidentes.Controllers :: IncidentesController (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Controllers\IncidentesController.cs
+ApiIncidentes.Converters :: EmptyToNullStringConverter (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Converters\EmptyToNullStringConverter.cs
+ApiIncidentes.Models.Dtos :: AuthResponse (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\AuthResponse.cs
+ApiIncidentes.Models.Dtos :: DatosGeneralesDto (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\DatosGeneralesDto.cs
+ApiIncidentes.Models.Dtos :: DescripcionHechosDto (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\DescripcionHechosDto.cs
+ApiIncidentes.Models.Dtos :: IncidenteRequest (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\IncidenteRequest.cs
+ApiIncidentes.Models.Dtos :: InformacionPrincipalDto (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\InformacionPrincipalDto.cs
+ApiIncidentes.Models.Dtos :: LoginRequest (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\LoginRequest.cs
+ApiIncidentes.Models.Dtos :: MotivoDto (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\MotivoDto.cs
+ApiIncidentes.Models.Dtos :: RefreshRequest (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\RefreshRequest.cs
+ApiIncidentes.Models.Dtos :: UbicacionDto (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\Dtos\UbicacionDto.cs
+ApiIncidentes.Models :: IncidenteResult (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\IncidenteResult.cs
+ApiIncidentes.Models :: JwtSettings (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Models\JwtSettings.cs
+ApiIncidentes.Repositories.Interfaces :: IIncidenteRepository (interface) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Repositories\Interfaces\IIncidenteRepository.cs
+ApiIncidentes.Repositories :: IncidenteRepository (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Repositories\IncidenteRepository.cs
+ApiIncidentes.Services.Implementations :: TokenService (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Services\Implementations\TokenService.cs
+ApiIncidentes.Services.Interfaces :: IIncidenteService (interface) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Services\Interfaces\IIncidenteService.cs
+ApiIncidentes.Services.Interfaces :: ITokenService (interface) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Services\Interfaces\ITokenService.cs
+ApiIncidentes.Services :: IncidenteService (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Services\IncidenteService.cs
+ApiIncidentes.Infrastructure :: IMySqlConnectionFactory (interface) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Services\MySqlConnectionFactory.cs
+ApiIncidentes.Infrastructure :: MySqlConnectionFactory (class) :: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\Services\MySqlConnectionFactory.cs
+
+====================================================================================================
+=  Clases/Interfaces duplicadas por nombre
+====================================================================================================
+No se detectaron tipos duplicados.
+Archivo: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\appsettings.Development.json
+ - (Sin ConnectionStrings)
+Archivo: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\appsettings.json
+ - (Sin ConnectionStrings)
+Archivo: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\appsettings.Development.json
+ - (Sin ConnectionStrings)
+Archivo: C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\appsettings.json
+ - MySql: Server=localhost;Port=3306;Database=incidentes;User Id=root;Password=Karina12$;SslMode=None;AllowUserVariables=true;
+
+====================================================================================================
+=  CompilaciÃ³n (dotnet clean / restore / build)
+====================================================================================================
+Compilaci+¦n iniciada a las 11/08/2025 10:40:15 p. m..
+     1>Proyecto "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln" en el nodo 1 (Clean destinos).
+     1>ValidateSolutionConfiguration:
+         Compilando la configuraci+¦n de soluciones "Debug|Any CPU".
+     1>El proyecto "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln" (1) est+í compilando "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj" (2) en el nodo 1 (Clean destinos).
+     2>CoreClean:
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\appsettings.Development.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\appsettings.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.staticwebassets.endpoints.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.exe".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.deps.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.runtimeconfig.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.pdb".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\System.Net.Http.Formatting.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\System.Web.Http.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\System.Web.Http.WebHost.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.OpenApi.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.Web.Infrastructure.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Newtonsoft.Json.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Swashbuckle.Core.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\WebActivatorEx.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\ApiIncidentes.xml".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.csproj.AssemblyReference.cache".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\rpswa.dswa.cache.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.GeneratedMSBuildEditorConfig.editorconfig".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.AssemblyInfoInputs.cache".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.AssemblyInfo.cs".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.csproj.CoreCompileInputs.cache".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.MvcApplicationPartsAssemblyInfo.cs".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.MvcApplicationPartsAssemblyInfo.cache".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\rjsmrazor.dswa.cache.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\staticwebassets.build.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\staticwebassets.build.json.cache".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\staticwebassets.build.endpoints.json".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncid.7AE2E37B.Up2Date".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\refint\ApiIncidentes.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.pdb".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.genruntimeconfig.cache".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ref\ApiIncidentes.dll".
+         Se eliminar+í el archivo "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\obj\Debug\net9.0\ApiIncidentes.xml".
+     2>Compilaci+¦n del proyecto terminada "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj" (Clean destinos).
+     1>Compilaci+¦n del proyecto terminada "C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln" (Clean destinos).
+
+Compilaci+¦n correcta.
+    0 Advertencia(s)
+    0 Errores
+
+Tiempo transcurrido 00:00:01.10
+  Determinando los proyectos que se van a restaurar...
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj : warning NU1701: El paquete "Microsoft.AspNet.WebApi.Client 4.0.20710" se restaur+¦ con ".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1" en lugar de la plataforma de destino del proyecto "net9.0". Puede que el paquete no sea totalmente compatible con el proyecto. [C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln]
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj : warning NU1701: El paquete "Microsoft.AspNet.WebApi.Core 4.0.20710" se restaur+¦ con ".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1" en lugar de la plataforma de destino del proyecto "net9.0". Puede que el paquete no sea totalmente compatible con el proyecto. [C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln]
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj : warning NU1701: El paquete "Microsoft.AspNet.WebApi.WebHost 4.0.20710" se restaur+¦ con ".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1" en lugar de la plataforma de destino del proyecto "net9.0". Puede que el paquete no sea totalmente compatible con el proyecto. [C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln]
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj : warning NU1701: El paquete "Microsoft.Net.Http 2.0.20710" se restaur+¦ con ".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1" en lugar de la plataforma de destino del proyecto "net9.0". Puede que el paquete no sea totalmente compatible con el proyecto. [C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln]
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj : warning NU1701: El paquete "Microsoft.Web.Infrastructure 1.0.0" se restaur+¦ con ".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1" en lugar de la plataforma de destino del proyecto "net9.0". Puede que el paquete no sea totalmente compatible con el proyecto. [C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln]
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj : warning NU1701: El paquete "Newtonsoft.Json 7.0.1" se restaur+¦ con ".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1" en lugar de la plataforma de destino del proyecto "net9.0". Puede que el paquete no sea totalmente compatible con el proyecto. [C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln]
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj : warning NU1701: El paquete "Swashbuckle.Core 5.6.0" se restaur+¦ con ".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1" en lugar de la plataforma de destino del proyecto "net9.0". Puede que el paquete no sea totalmente compatible con el proyecto. [C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln]
+C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj : warning NU1701: El paquete "WebActivatorEx 2.0.0" se restaur+¦ con ".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1" en lugar de la plataforma de destino del proyecto "net9.0". Puede que el paquete no sea totalmente compatible con el proyecto. [C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes.sln]
+  Se ha restaurado C:\Users\izakb\source\repos\ApiIncidentes\ApiIncidentes\ApiIncidentes.csproj (en 968 ms).
+Error al ejecutar build.
+
+====================================================================================================
+=  Resumen rÃ¡pido de problemas potenciales
+====================================================================================================
+No se detectaron problemas evidentes en esta auditorÃ­a.
+
+>>> FIN DEL REPORTE: api-audit-report.txt

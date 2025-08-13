@@ -1,0 +1,1368 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "API Incidentes",
+    "description": "API Incidentes",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/Auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Autentica un usuario y devuelve un JWT + refresh token.",
+        "requestBody": {
+          "description": "Usuario y contraseña válidos.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Auth/refresh": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Refresca el access token usando un refresh token válido.",
+        "requestBody": {
+          "description": "Contiene el refreshToken vigente.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/tipo-rol": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de roles de persona.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/tipo-nacionalidad": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de nacionalidades.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/tipo-genero": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de géneros.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/tipo-calibre": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de calibres.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/marca-arma": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de marcas de arma.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/modelo-arma": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de modelos de arma.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/tipo-arma": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de tipos de arma.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/subtipos-arma": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Subtipos de arma por tipo padre.",
+        "parameters": [
+          {
+            "name": "idPadre",
+            "in": "query",
+            "description": "ID del tipo padre.",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/clase-vehiculo": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de clases de vehículo.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/tipo-vehiculo": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de tipos de vehículo.",
+        "parameters": [
+          {
+            "name": "idPadre",
+            "in": "query",
+            "description": "ID del tipo padre.",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/tipo-origen-incidente": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de origen del incidente.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/autoridad-responsable": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de origen del incidente.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/tipo-dependencia-recibe": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de origen del incidente.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/motivo": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de origen del incidente.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/marca-vehiculo": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de origen del incidente.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/estado": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de origen del incidente.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/municipio": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de tipos de vehículo.",
+        "parameters": [
+          {
+            "name": "idPadre",
+            "in": "query",
+            "description": "ID del tipo padre.",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/sub-motivo": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de tipos de vehículo.",
+        "parameters": [
+          {
+            "name": "idPadre",
+            "in": "query",
+            "description": "ID del tipo padre.",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalogos/sub-marca": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "summary": "Catálogo de tipos de vehículo.",
+        "parameters": [
+          {
+            "name": "idPadre",
+            "in": "query",
+            "description": "ID del tipo padre.",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CatalogoItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Incidentes": {
+      "post": {
+        "tags": [
+          "Incidentes"
+        ],
+        "summary": "Crea un incidente: guarda con SP_PrimerGuardado, genera folio y lo retorna.",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IncidenteRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IncidenteRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/IncidenteRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/IncidenteResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IncidenteResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IncidenteResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/per-veh-arm": {
+      "post": {
+        "tags": [
+          "PerVehArm"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PerVehArm"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PerVehArm"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PerVehArm"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ArmaItem": {
+        "type": "object",
+        "properties": {
+          "clasificacionArma": {
+            "pattern": "^$|^(CORTA|LARGA|BLANCA)$",
+            "type": "string",
+            "nullable": true
+          },
+          "id_tipoArma": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_marcaArma": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_modeloArma": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_calibreArma": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "observacionArma": {
+            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\\s\\.,;:\\-\\(\\)#\\/]{5,300}$",
+            "type": "string",
+            "nullable": true
+          },
+          "matriculaArma": {
+            "pattern": "^$|^[A-Za-z0-9]{4,20}$",
+            "type": "string",
+            "nullable": true
+          },
+          "tipoAccesorio": {
+            "pattern": "^$|^(CARTUCHOS|CARGADORES)$",
+            "type": "string",
+            "nullable": true
+          },
+          "cartuchos": {
+            "maximum": 999,
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "cargadores": {
+            "maximum": 999,
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "observacionBlanca": {
+            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\\s\\.,;:\\-\\(\\)#\\/]{5,300}$",
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AuthResponse": {
+        "type": "object",
+        "properties": {
+          "accessToken": {
+            "type": "string",
+            "nullable": true
+          },
+          "refreshToken": {
+            "type": "string",
+            "nullable": true
+          },
+          "expiresAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CatalogoItem": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "padreId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activo": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DatosGeneralesDto": {
+        "type": "object",
+        "properties": {
+          "fechaCaptura": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "horaCaptura": {
+            "pattern": "^([01]\\d|2[0-3]):([0-5]\\d)$",
+            "type": "string",
+            "nullable": true
+          },
+          "fechaIncidente": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "horaIncidente": {
+            "pattern": "^([01]\\d|2[0-3]):([0-5]\\d)$",
+            "type": "string",
+            "nullable": true
+          },
+          "tipoIncidente": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "autoridadResp": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "origenIncidente": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "referenciaOrigen": {
+            "pattern": "^(https?://)?([A-Za-z0-9\\-]+\\.)+[A-Za-z]{2,6}(:\\d{1,5})?(/.*)?$",
+            "type": "string",
+            "nullable": true
+          },
+          "agenciaRecibe": {
+            "maxLength": 100,
+            "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ]+$",
+            "type": "string",
+            "nullable": true
+          },
+          "dependencia": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DescripcionHechosDto": {
+        "type": "object",
+        "properties": {
+          "descripcionHechos": {
+            "maxLength": 40000,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "IncidenteRequest": {
+        "type": "object",
+        "properties": {
+          "informacionPrincipal": {
+            "$ref": "#/components/schemas/InformacionPrincipalDto"
+          },
+          "datosGenerales": {
+            "$ref": "#/components/schemas/DatosGeneralesDto"
+          },
+          "motivos": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MotivoDto"
+            },
+            "nullable": true
+          },
+          "ubicacion": {
+            "$ref": "#/components/schemas/UbicacionDto"
+          },
+          "descripcionHechos": {
+            "$ref": "#/components/schemas/DescripcionHechosDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "IncidenteResult": {
+        "type": "object",
+        "properties": {
+          "exito": {
+            "type": "boolean",
+            "description": "Indica si la operación fue exitosa."
+          },
+          "folio": {
+            "type": "string",
+            "description": "Folio generado por la base de datos o lógica de negocio.",
+            "nullable": true
+          },
+          "mensaje": {
+            "type": "string",
+            "description": "Mensaje adicional (por ejemplo “Guardado con éxito” o detalle de error).",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Resultado del proceso de guardar un incidente."
+      },
+      "InformacionPrincipalDto": {
+        "type": "object",
+        "properties": {
+          "folio": {
+            "type": "string",
+            "description": "Folio generado por el sistema.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginRequest": {
+        "required": [
+          "contrasena",
+          "usuario"
+        ],
+        "type": "object",
+        "properties": {
+          "usuario": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "contrasena": {
+            "maxLength": 100,
+            "minLength": 6,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "MotivoDto": {
+        "type": "object",
+        "properties": {
+          "id_subcategoria": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PerVehArm": {
+        "type": "object",
+        "properties": {
+          "personas": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PersonaItem"
+            },
+            "nullable": true
+          },
+          "vehiculos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/VehiculoItem"
+            },
+            "nullable": true
+          },
+          "armas": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ArmaItem"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PersonaItem": {
+        "type": "object",
+        "properties": {
+          "condicion": {
+            "pattern": "^$|^(CON VIDA|SIN VIDA)$",
+            "type": "string",
+            "nullable": true
+          },
+          "lesiones": {
+            "pattern": "^$|^(SI|NO)$",
+            "type": "string",
+            "nullable": true
+          },
+          "apaterno": {
+            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ\\s]{2,30}$",
+            "type": "string",
+            "nullable": true
+          },
+          "amaterno": {
+            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ\\s]{2,30}$",
+            "type": "string",
+            "nullable": true
+          },
+          "nombres": {
+            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ\\s]{2,30}$",
+            "type": "string",
+            "nullable": true
+          },
+          "sexo": {
+            "pattern": "^$|^(M|F|OTRO)$",
+            "type": "string",
+            "nullable": true
+          },
+          "fechaNac": {
+            "pattern": "^$|^\\d{4}-\\d{2}-\\d{2}$",
+            "type": "string",
+            "nullable": true
+          },
+          "edad": {
+            "maximum": 150,
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_nacionalidad": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_rolPersona": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "menorEdad": {
+            "pattern": "^$|^(SI|NO)$",
+            "type": "string",
+            "nullable": true
+          },
+          "observacionesPersona": {
+            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\\s\\.,;:\\-\\(\\)#\\/]{5,300}$",
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProblemDetails": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detail": {
+            "type": "string",
+            "nullable": true
+          },
+          "instance": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": { }
+      },
+      "RefreshRequest": {
+        "required": [
+          "refreshToken"
+        ],
+        "type": "object",
+        "properties": {
+          "refreshToken": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UbicacionDto": {
+        "type": "object",
+        "properties": {
+          "estado": {
+            "maxLength": 100,
+            "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ]+$",
+            "type": "string",
+            "nullable": true
+          },
+          "municipio": {
+            "maxLength": 100,
+            "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ]+$",
+            "type": "string",
+            "nullable": true
+          },
+          "localidad": {
+            "maxLength": 100,
+            "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ]*$",
+            "type": "string",
+            "nullable": true
+          },
+          "localidadManual": {
+            "type": "string",
+            "nullable": true
+          },
+          "colonia": {
+            "type": "string",
+            "nullable": true
+          },
+          "coloniaManual": {
+            "type": "string",
+            "nullable": true
+          },
+          "calle": {
+            "type": "string",
+            "nullable": true
+          },
+          "calleManual": {
+            "type": "string",
+            "nullable": true
+          },
+          "noExt": {
+            "type": "string",
+            "nullable": true
+          },
+          "entreCalle": {
+            "type": "string",
+            "nullable": true
+          },
+          "entreCalleManual": {
+            "type": "string",
+            "nullable": true
+          },
+          "noInt": {
+            "type": "string",
+            "nullable": true
+          },
+          "yCalle": {
+            "type": "string",
+            "nullable": true
+          },
+          "yCalleManual": {
+            "type": "string",
+            "nullable": true
+          },
+          "cp": {
+            "pattern": "^\\d{1,5}$",
+            "type": "string",
+            "nullable": true
+          },
+          "referencias": {
+            "type": "string",
+            "nullable": true
+          },
+          "tipoUbicacion": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "latitud": {
+            "maximum": 32.718333,
+            "minimum": 14.540833,
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "longitudCoord": {
+            "pattern": "^-?\\d+(\\.\\d{1,6})?$",
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tramo": {
+            "type": "string",
+            "nullable": true
+          },
+          "kilometro": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "VehiculoItem": {
+        "type": "object",
+        "properties": {
+          "id_claseVehiculo": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "anioModeloVeh": {
+            "maximum": 2099,
+            "minimum": 1930,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_tipoVehiculo": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_marcaVeh": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "placa": {
+            "pattern": "^$|^[A-Za-z0-9]{7,10}$",
+            "type": "string",
+            "nullable": true
+          },
+          "id_submarcaVeh": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "serie": {
+            "pattern": "^$|^[A-Za-z0-9]{4,17}$",
+            "type": "string",
+            "nullable": true
+          },
+          "colorVeh": {
+            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ\\s]{3,20}$",
+            "type": "string",
+            "nullable": true
+          },
+          "caracteristicasVehiculo": {
+            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\\s\\.,;:\\-\\(\\)#\\/]{5,300}$",
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Authorization: Bearer {token}",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}

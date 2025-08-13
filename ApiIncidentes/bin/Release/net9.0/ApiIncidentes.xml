@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ApiIncidentes</name>
+    </assembly>
+    <members>
+        <member name="M:ApiIncidentes.Controllers.AuthController.Login(ApiIncidentes.Models.Dtos.LoginRequest)">
+            <summary>
+            Autentica un usuario y devuelve un JWT + refresh token.
+            </summary>
+            <param name="req">Usuario y contraseña válidos.</param>
+            <returns>
+            200 OK con <see cref="T:ApiIncidentes.Models.Dtos.AuthResponse"/> si credenciales correctas; 
+            401 Unauthorized si fallan.
+            </returns>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.AuthController.Refresh(ApiIncidentes.Models.Dtos.RefreshRequest)">
+            <summary>
+            Refresca el access token usando un refresh token válido.
+            </summary>
+            <param name="req">Contiene el refreshToken vigente.</param>
+            <returns>
+            200 OK con nuevos tokens; 
+            400 BadRequest si el access token es inválido; 
+            401 Unauthorized si el refresh token no coincide.
+            </returns>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.IncidentesController.Crear(ApiIncidentes.Models.Dtos.IncidenteRequest)">
+            <summary>Crea un incidente: guarda con SP_PrimerGuardado, genera folio y lo retorna.</summary>
+        </member>
+        <member name="T:ApiIncidentes.Converters.EmptyToNullStringConverter">
+            <summary>
+            Convierte cadenas vacías ("") a null al deserializar.
+            Si la cadena tiene contenido, la deja intacta.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.Dtos.InformacionPrincipalDto.Folio">
+            <summary>Folio generado por el sistema.</summary>
+        </member>
+        <member name="T:ApiIncidentes.Models.IncidenteResult">
+            <summary>
+            Resultado del proceso de guardar un incidente.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.IncidenteResult.Exito">
+            <summary>
+            Indica si la operación fue exitosa.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.IncidenteResult.Folio">
+            <summary>
+            Folio generado por la base de datos o lógica de negocio.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.IncidenteResult.Mensaje">
+            <summary>
+            Mensaje adicional (por ejemplo “Guardado con éxito” o detalle de error).
+            </summary>
+        </member>
+        <member name="T:ApiIncidentes.Repositories.Interfaces.IIncidenteRepository">
+            <summary>
+            Define la persistencia de incidentes en la base de datos.
+            </summary>
+        </member>
+        <member name="M:ApiIncidentes.Repositories.Interfaces.IIncidenteRepository.InsertarIncidenteAsync(ApiIncidentes.Models.Dtos.IncidenteRequest)">
+            <summary>
+            Inserta el incidente y retorna el folio generado.
+            </summary>
+        </member>
+    </members>
+</doc>

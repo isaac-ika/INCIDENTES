@@ -1,0 +1,137 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ApiIncidentes</name>
+    </assembly>
+    <members>
+        <member name="M:ApiIncidentes.Controllers.AuthController.Login(ApiIncidentes.Models.Dtos.LoginRequest)">
+            <summary>
+            Autentica un usuario y devuelve un JWT + refresh token.
+            </summary>
+            <param name="req">Usuario y contraseña válidos.</param>
+            <returns>
+            200 OK con <see cref="T:ApiIncidentes.Models.Dtos.AuthResponse"/> si credenciales correctas; 
+            401 Unauthorized si fallan.
+            </returns>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.AuthController.Refresh(ApiIncidentes.Models.Dtos.RefreshRequest)">
+            <summary>
+            Refresca el access token usando un refresh token válido.
+            </summary>
+            <param name="req">Contiene el refreshToken vigente.</param>
+            <returns>
+            200 OK con nuevos tokens; 
+            400 BadRequest si el access token es inválido; 
+            401 Unauthorized si el refresh token no coincide.
+            </returns>
+        </member>
+        <member name="T:ApiIncidentes.Controllers.CatalogosController">
+            <summary>Endpoints para obtener catálogos.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoRol">
+            <summary>Catálogo de roles de persona.</summary>
+            <returns>Lista de elementos de catálogo.</returns>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoNacionalidad">
+            <summary>Catálogo de nacionalidades.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoGenero">
+            <summary>Catálogo de géneros.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoCalibre">
+            <summary>Catálogo de calibres.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.MarcaArma">
+            <summary>Catálogo de marcas de arma.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.ModeloArma">
+            <summary>Catálogo de modelos de arma.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoArma">
+            <summary>Catálogo de tipos de arma.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.SubtiposArma(System.Int32)">
+            <summary>Subtipos de arma por tipo padre.</summary>
+            <param name="idPadre">ID del tipo padre.</param>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.ClaseVehiculo">
+            <summary>Catálogo de clases de vehículo.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoVehiculo(System.Int32)">
+            <summary>Catálogo de tipos de vehículo.</summary>
+            /// <param name="idPadre">ID del tipo padre.</param>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoOrigenIncidente">
+            <summary>Catálogo de origen del incidente.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoAutoridadResponsable">
+            <summary>Catálogo de origen del incidente.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.TipoDependenciaRecibe">
+            <summary>Catálogo de origen del incidente.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.Motivo">
+            <summary>Catálogo de origen del incidente.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.MarcaVehiculo">
+            <summary>Catálogo de origen del incidente.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.Estado">
+            <summary>Catálogo de origen del incidente.</summary>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.Municipio(System.Int32)">
+            <summary>Catálogo de tipos de vehículo.</summary>
+            /// <param name="idPadre">ID del tipo padre.</param>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.SubMotivo(System.Int32)">
+            <summary>Catálogo de tipos de vehículo.</summary>
+            /// <param name="idPadre">ID del tipo padre.</param>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.SubMarca(System.Int32)">
+            <summary>Catálogo de tipos de vehículo.</summary>
+            /// <param name="idPadre">ID del tipo padre.</param>
+        </member>
+        <member name="M:ApiIncidentes.Controllers.IncidentesController.Crear(ApiIncidentes.Models.Dtos.IncidenteRequest)">
+            <summary>Crea un incidente: guarda con SP_PrimerGuardado, genera folio y lo retorna.</summary>
+        </member>
+        <member name="T:ApiIncidentes.Converters.EmptyToNullStringConverter">
+            <summary>
+            Convierte cadenas vacías ("") a null al deserializar.
+            Si la cadena tiene contenido, la deja intacta.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.Dtos.InformacionPrincipalDto.Folio">
+            <summary>Folio generado por el sistema.</summary>
+        </member>
+        <member name="T:ApiIncidentes.Models.IncidenteResult">
+            <summary>
+            Resultado del proceso de guardar un incidente.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.IncidenteResult.Exito">
+            <summary>
+            Indica si la operación fue exitosa.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.IncidenteResult.Folio">
+            <summary>
+            Folio generado por la base de datos o lógica de negocio.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.IncidenteResult.Mensaje">
+            <summary>
+            Mensaje adicional (por ejemplo “Guardado con éxito” o detalle de error).
+            </summary>
+        </member>
+        <member name="T:ApiIncidentes.Repositories.Interfaces.IIncidenteRepository">
+            <summary>
+            Define la persistencia de incidentes en la base de datos.
+            </summary>
+        </member>
+        <member name="M:ApiIncidentes.Repositories.Interfaces.IIncidenteRepository.InsertarIncidenteAsync(ApiIncidentes.Models.Dtos.IncidenteRequest)">
+            <summary>
+            Inserta el incidente y retorna el folio generado.
+            </summary>
+        </member>
+    </members>
+</doc>
