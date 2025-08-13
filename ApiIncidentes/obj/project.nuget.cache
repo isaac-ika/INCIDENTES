@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "yC4Pq5W9IzA=",
+  "dgSpecHash": "0G1k4oIxSgs=",
   "success": true,
-  "projectFilePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+  "projectFilePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\carlo\\.nuget\\packages\\benchmarkdotnet\\0.15.2\\benchmarkdotnet.0.15.2.nupkg.sha512",
     "C:\\Users\\carlo\\.nuget\\packages\\benchmarkdotnet.annotations\\0.15.2\\benchmarkdotnet.annotations.0.15.2.nupkg.sha512",
@@ -71,9 +71,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "El paquete \"Microsoft.AspNet.WebApi.Client 4.0.20710\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net9.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
-      "projectPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "projectPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "filePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "libraryId": "Microsoft.AspNet.WebApi.Client",
       "targetGraphs": [
         "net9.0"
@@ -83,9 +83,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "El paquete \"Microsoft.AspNet.WebApi.Core 4.0.20710\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net9.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
-      "projectPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "projectPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "filePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "libraryId": "Microsoft.AspNet.WebApi.Core",
       "targetGraphs": [
         "net9.0"
@@ -95,9 +95,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "El paquete \"Microsoft.AspNet.WebApi.WebHost 4.0.20710\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net9.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
-      "projectPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "projectPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "filePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "libraryId": "Microsoft.AspNet.WebApi.WebHost",
       "targetGraphs": [
         "net9.0"
@@ -107,9 +107,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "El paquete \"Microsoft.Net.Http 2.0.20710\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net9.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
-      "projectPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "projectPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "filePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "libraryId": "Microsoft.Net.Http",
       "targetGraphs": [
         "net9.0"
@@ -119,9 +119,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "El paquete \"Microsoft.Web.Infrastructure 1.0.0\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net9.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
-      "projectPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "projectPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "filePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "libraryId": "Microsoft.Web.Infrastructure",
       "targetGraphs": [
         "net9.0"
@@ -131,9 +131,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "El paquete \"Newtonsoft.Json 7.0.1\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net9.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
-      "projectPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "projectPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "filePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "libraryId": "Newtonsoft.Json",
       "targetGraphs": [
         "net9.0"
@@ -143,9 +143,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "El paquete \"Swashbuckle.Core 5.6.0\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net9.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
-      "projectPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "projectPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "filePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "libraryId": "Swashbuckle.Core",
       "targetGraphs": [
         "net9.0"
@@ -155,9 +155,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "El paquete \"WebActivatorEx 2.0.0\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net9.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
-      "projectPath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "projectPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\carlo\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
+      "filePath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.csproj",
       "libraryId": "WebActivatorEx",
       "targetGraphs": [
         "net9.0"
