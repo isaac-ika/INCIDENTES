@@ -1,51 +1,141 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
-namespace ApiIncidentes.Models.Dtos
+namespace ApiIncidentes.Models.Dtos;
+
+public class UbicacionDto : IValidatableObject
 {
-    public class UbicacionDto
+   
+    [JsonPropertyName("urbanaBandera")]
+    public bool UrbanaBandera { get; set; }
+
+    [JsonPropertyName("coordenadasBandera")]
+    public bool CoordenadasBandera { get; set; }
+
+    [JsonPropertyName("tramoCarreteraBandera")]
+    public bool TramoCarreteraBandera { get; set; }
+
+  
+    [Required, RegularExpression(@"^[A-Za-z0-9 ]+$"), StringLength(100)]
+    public string? Estado { get; set; }
+
+    [Required, RegularExpression(@"^[A-Za-z0-9 ]+$"), StringLength(100)]
+    public string? Municipio { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(100)]
+    public string? Localidad { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(30)]
+    public string? LocalidadManual { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(100)]
+    public string? Colonia { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(30)]
+    public string? ColoniaManual { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(100)]
+    public string? Calle { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(60)]
+    public string? CalleManual { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(100)]
+    public string? EntreCalle { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(60)]
+    public string? EntreCalleManual { get; set; }
+
+    [JsonPropertyName("yCalle")]
+    public string? YCalle { get; set; }
+
+    [JsonPropertyName("YCalleManual")]
+    public string? YCalleManual { get; set; }
+
+    
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(5)]
+    public string? NoExt { get; set; }
+
+    [RegularExpression(@"^[A-Za-z0-9 ]*$"), StringLength(5)]
+    public string? NoInt { get; set; }
+
+    [RegularExpression(@"^\d{1,5}$", ErrorMessage = "Código postal de 5 dígitos")]
+    public string? CP { get; set; }
+
+    [JsonPropertyName("Referencias")]
+    public string? Referencias { get; set; }
+
+   
+    [StringLength(50)]
+    public string? TipoUbicacion { get; set; }
+
+    [Range(14.540833, 32.718333)]
+    public decimal? Latitud { get; set; }
+
+    [RegularExpression(@"^-?\d+(\.\d{1,6})?$")]
+    public decimal? LongitudCoord { get; set; }
+
+   
+    [StringLength(50)]
+    public string? Tramo { get; set; }
+
+    [RegularExpression(@"^(?:0|[1-9]\d{0,4})(?:\.\d{1,3})?$")]
+    [JsonPropertyName("kilometro")]
+    public string? Kilometro { get; set; }
+
+    
+    public IEnumerable<ValidationResult> Validate(ValidationContext context)
     {
-        [RegularExpression(@"^[A-Za-z0-9 ]+$", ErrorMessage = "Solo letras, números y espacios")]
-        [StringLength(100)]
-        public string? Estado { get; set; }
+       
+        if (UrbanaBandera)
+        {
+            if (string.IsNullOrWhiteSpace(Localidad) && string.IsNullOrWhiteSpace(LocalidadManual))
+                yield return new ValidationResult("Localidad o LocalidadManual es obligatoria.",
+                    new[] { nameof(Localidad), nameof(LocalidadManual) });
 
-        [RegularExpression(@"^[A-Za-z0-9 ]+$", ErrorMessage = "Solo letras, números y espacios")]
-        [StringLength(100)]
-        public string? Municipio { get; set; }
+            if (string.IsNullOrWhiteSpace(Colonia) && string.IsNullOrWhiteSpace(ColoniaManual))
+                yield return new ValidationResult("Colonia o ColoniaManual es obligatoria.",
+                    new[] { nameof(Colonia), nameof(ColoniaManual) });
 
-        [RegularExpression(@"^[A-Za-z0-9 ]*$", ErrorMessage = "Solo letras, números y espacios")]
-        [StringLength(100)]
-        public string? Localidad { get; set; }
+            if (string.IsNullOrWhiteSpace(Calle) && string.IsNullOrWhiteSpace(CalleManual))
+                yield return new ValidationResult("Calle o CalleManual es obligatoria.",
+                    new[] { nameof(Calle), nameof(CalleManual) });
 
-        public string? LocalidadManual { get; set; }
-        public string? Colonia { get; set; }
-        public string? ColoniaManual { get; set; }
-        public string? Calle { get; set; }
-        public string? CalleManual { get; set; }
-        public string? NoExt { get; set; }
-        public string? EntreCalle { get; set; }
-        public string? EntreCalleManual { get; set; }
-        public string? NoInt { get; set; }
+            if (string.IsNullOrWhiteSpace(EntreCalle) && string.IsNullOrWhiteSpace(EntreCalleManual))
+                yield return new ValidationResult("EntreCalle o EntreCalleManual es obligatoria.",
+                    new[] { nameof(EntreCalle), nameof(EntreCalleManual) });
 
-        [JsonPropertyName("yCalle")]
-        public string? YCalle { get; set; }
-        public string? YCalleManual { get; set; }
+            if (string.IsNullOrWhiteSpace(YCalle) && string.IsNullOrWhiteSpace(YCalleManual))
+                yield return new ValidationResult("YCalle o YCalleManual es obligatoria.",
+                    new[] { nameof(YCalle), nameof(YCalleManual) });
+        }
 
-        [RegularExpression(@"^\d{1,5}$", ErrorMessage = "Código postal de 1 a 5 dígitos")]
-        public string? CP { get; set; }
+      
+        if (CoordenadasBandera)
+        {
+            if (Latitud == null)
+                yield return new ValidationResult(
+                    "Latitud es obligatoria cuando CoordenadasBandera es true.",
+                    new[] { nameof(Latitud) });
 
-        public string? Referencias { get; set; }
+            if (LongitudCoord == null)
+                yield return new ValidationResult(
+                    "LongitudCoord es obligatoria cuando CoordenadasBandera es true.",
+                    new[] { nameof(LongitudCoord) });
+        }
 
-        [StringLength(50, ErrorMessage = "Máximo 50 caracteres")]
-        public string? TipoUbicacion { get; set; }
+      
+        if (TramoCarreteraBandera)
+        {
+            if (string.IsNullOrWhiteSpace(Tramo))
+                yield return new ValidationResult(
+                    "Tramo es obligatorio cuando TramoCarreteraBandera es true.",
+                    new[] { nameof(Tramo) });
 
-        [Range(14.540833, 32.718333, ErrorMessage = "Latitud fuera de rango para México")]
-        public decimal? Latitud { get; set; }
-
-        [RegularExpression(@"^-?\d+(\.\d{1,6})?$", ErrorMessage = "Hasta 6 decimales")]
-        public decimal? LongitudCoord { get; set; }
-
-        public string? Tramo { get; set; }
-        public string? Kilometro { get; set; }
+            if (string.IsNullOrWhiteSpace(Kilometro))
+                yield return new ValidationResult(
+                    "Kilometro es obligatorio cuando TramoCarreteraBandera es true.",
+                    new[] { nameof(Kilometro) });
+        }
     }
 }

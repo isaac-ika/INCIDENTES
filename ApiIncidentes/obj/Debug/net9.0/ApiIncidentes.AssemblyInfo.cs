@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiIncidentes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f88fc875fa8190f1ecd7a03a36eb94d263d35b29")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2e28892b8a9b4ae5b07b3097ee775bc335c3297")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiIncidentes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiIncidentes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

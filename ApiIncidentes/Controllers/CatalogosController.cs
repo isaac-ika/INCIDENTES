@@ -3,8 +3,10 @@ using ApiIncidentes.Models;
 using ApiIncidentes.Models.Dtos;
 using ApiIncidentes.Services;
 using BenchmarkDotNet.Reports;
+using BenchmarkDotNet.Running;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Prometheus;
 using Swashbuckle.Swagger.Annotations;
 
 namespace ApiIncidentes.Controllers
@@ -27,44 +29,44 @@ namespace ApiIncidentes.Controllers
 
         /// <summary>Catálogo de nacionalidades.</summary>
         [HttpGet("tipo-nacionalidad")]
-        [SwaggerOperation( "Obtiene nacionalidades", Tags = new[] { "Catálogos" })]
+        [SwaggerOperation("Obtiene nacionalidades", Tags = new[] { "Catálogos" })]
         [ProducesResponseType(typeof(IEnumerable<CatalogoItem>), StatusCodes.Status200OK)]
         public async Task<ActionResult<IEnumerable<CatalogoItem>>> TipoNacionalidad() => Ok(await _svc.TipoNacionalidad());
 
         /// <summary>Catálogo de géneros.</summary>
         [HttpGet("tipo-genero")]
-        [SwaggerOperation( "Obtiene géneros", Tags = new[] { "Catálogos" })]
+        [SwaggerOperation("Obtiene géneros", Tags = new[] { "Catálogos" })]
         [ProducesResponseType(typeof(IEnumerable<CatalogoItem>), StatusCodes.Status200OK)]
         public async Task<ActionResult<IEnumerable<CatalogoItem>>> TipoGenero() => Ok(await _svc.TipoGenero());
 
         /// <summary>Catálogo de calibres.</summary>
         [HttpGet("tipo-calibre")]
-        [SwaggerOperation( "Obtiene calibres", Tags = new[] { "Catálogos" })]
+        [SwaggerOperation("Obtiene calibres", Tags = new[] { "Catálogos" })]
         [ProducesResponseType(typeof(IEnumerable<CatalogoItem>), StatusCodes.Status200OK)]
         public async Task<ActionResult<IEnumerable<CatalogoItem>>> TipoCalibre() => Ok(await _svc.TipoCalibre());
 
         /// <summary>Catálogo de marcas de arma.</summary>
         [HttpGet("marca-arma")]
-        [SwaggerOperation( "Obtiene marcas de arma", Tags = new[] { "Catálogos" })]
+        [SwaggerOperation("Obtiene marcas de arma", Tags = new[] { "Catálogos" })]
         [ProducesResponseType(typeof(IEnumerable<CatalogoItem>), StatusCodes.Status200OK)]
         public async Task<ActionResult<IEnumerable<CatalogoItem>>> MarcaArma() => Ok(await _svc.MarcaArma());
 
         /// <summary>Catálogo de modelos de arma.</summary>
         [HttpGet("modelo-arma")]
-        [SwaggerOperation( "Obtiene modelos de arma", Tags = new[] { "Catálogos" })]
+        [SwaggerOperation("Obtiene modelos de arma", Tags = new[] { "Catálogos" })]
         [ProducesResponseType(typeof(IEnumerable<CatalogoItem>), StatusCodes.Status200OK)]
         public async Task<ActionResult<IEnumerable<CatalogoItem>>> ModeloArma() => Ok(await _svc.ModeloArma());
 
         /// <summary>Catálogo de tipos de arma.</summary>
         [HttpGet("tipo-arma")]
-        [SwaggerOperation(  "Obtiene tipos de arma", Tags = new[] { "Catálogos" })]
+        [SwaggerOperation("Obtiene tipos de arma", Tags = new[] { "Catálogos" })]
         [ProducesResponseType(typeof(IEnumerable<CatalogoItem>), StatusCodes.Status200OK)]
         public async Task<ActionResult<IEnumerable<CatalogoItem>>> TipoArma() => Ok(await _svc.TipoArma());
 
         /// <summary>Subtipos de arma por tipo padre.</summary>
         /// <param name="idPadre">ID del tipo padre.</param>
         [HttpGet("subtipos-arma")]
-        [SwaggerOperation(  "Obtiene subtipos de arma", Tags = new[] { "Catálogos" })]
+        [SwaggerOperation("Obtiene subtipos de arma", Tags = new[] { "Catálogos" })]
         [ProducesResponseType(typeof(IEnumerable<CatalogoItem>), StatusCodes.Status200OK)]
         public async Task<ActionResult<IEnumerable<CatalogoItem>>> SubtiposArma([FromQuery] int idPadre)
             => Ok(await _svc.SubtiposArma(idPadre));
@@ -86,7 +88,7 @@ namespace ApiIncidentes.Controllers
 
         /// <summary>Catálogo de origen del incidente.</summary>
         [HttpGet("tipo-origen-incidente")]
-        [SwaggerOperation( "Obtiene origen del incidente", Tags = new[] { "Catálogos" })]
+        [SwaggerOperation("Obtiene origen del incidente", Tags = new[] { "Catálogos" })]
         [ProducesResponseType(typeof(IEnumerable<CatalogoItem>), StatusCodes.Status200OK)]
         public async Task<ActionResult<IEnumerable<CatalogoItem>>> TipoOrigenIncidente() => Ok(await _svc.TipoOrigenIncidente());
 
@@ -151,5 +153,25 @@ namespace ApiIncidentes.Controllers
             => Ok(await _svc.SubMarca(idPadre));
 
 
+        /// <summary>
+        /// Consulta un incidente por folio, fecha, motivo o estado 
+        /// </summary>
+        [HttpGet("consultar-incidente")]
+        [SwaggerOperation("Consulta un incidente (solo un parámetro a la vez)", Tags = new[] { "Catálogos" })]
+        [ProducesResponseType(typeof(object), StatusCodes.Status200OK)]
+        public async Task<ActionResult<object>> ConsultarIncidente(
+            [FromQuery] string? folio,
+            [FromQuery] DateTime? fechaInicio,
+            [FromQuery] DateTime? fechaFinal,
+            [FromQuery] int? idMotivo,
+            [FromQuery] string? estado)
+        {
+            var result = await _svc.ConsultarIncidenteAsync(
+                folio, fechaInicio, fechaFinal, idMotivo, estado);
+            return Ok(result);
+        }
+
+
     }
+
 }

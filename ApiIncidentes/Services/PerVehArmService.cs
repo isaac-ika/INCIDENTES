@@ -17,7 +17,6 @@ namespace ApiIncidentes.Services
             return new PerVehArmResult
             {
                 Exito = true,
-                Folio = folio,
                 Mensaje = "Guardado con éxito"
             };
         }

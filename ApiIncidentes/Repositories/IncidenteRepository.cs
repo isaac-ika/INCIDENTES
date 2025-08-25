@@ -1,60 +1,32 @@
-﻿namespace ApiIncidentes.Repositories
-{
-    using ApiIncidentes.Infrastructure;
-    using ApiIncidentes.Models.Dtos;
-    using ApiIncidentes.Repositories.Interfaces;
-    using Dapper;
-    using System.Data;
-    using System.Globalization;
-    using System.Text.Json;
-    using System.Text.Json.Serialization;
+﻿using ApiIncidentes.Infrastructure;
+using ApiIncidentes.Models;
+using ApiIncidentes.Models.Dtos;
+using ApiIncidentes.Repositories.Interfaces;
+using ApiIncidentes.Utils;
+using Dapper;
+using System;
+using System.Data;
+using System.Globalization;
+using System.Linq;
+using System.Text.Json;
+using System.Threading.Tasks;
 
+namespace ApiIncidentes.Repositories
+{
     public class IncidenteRepository : IIncidenteRepository
     {
         private readonly IMySqlConnectionFactory _factory;
+
         public IncidenteRepository(IMySqlConnectionFactory factory) => _factory = factory;
 
-        public async Task<string> InsertarIncidenteAsync(IncidenteRequest request)
+        public async Task<IncidenteResult> InsertarIncidenteAsync(IncidenteRequest request)
         {
-            string folio = null;
-            //await using var con = _factory.Create();
-            //await con.OpenAsync();
-
-            //// 1) Serializa el payload (camelCase, sin nulls)
-            //var payload = JsonSerializer.Serialize(
-            //    request,
-            //    new JsonSerializerOptions
-            //    {
-            //        DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull,
-            //        PropertyNamingPolicy = JsonNamingPolicy.CamelCase
-            //    }
-            //);
-
-            //// 2) Guardar → OUT p_id
-            //var pSave = new DynamicParameters();
-            //pSave.Add("p_payload", payload, DbType.String, ParameterDirection.Input);
-            //pSave.Add("p_id", dbType: DbType.Int64, direction: ParameterDirection.Output);
-
-
-            ////Aqui es donde debemos meter el numero SP de insert
-            //await con.ExecuteAsync("SP_InsertarIncidente", pSave, commandType: CommandType.StoredProcedure);
-            //var newId = pSave.Get<long>("p_id");
-
-            //// 3) Folio → OUT nuevo_folio (nombre exacto de tu SP)
-            //var pFolio = new DynamicParameters();
-            //pFolio.Add("nuevo_folio", dbType: DbType.String, size: 32, direction: ParameterDirection.Output);
-
-            //await con.ExecuteAsync("SP_GenerarFolio", pFolio, commandType: CommandType.StoredProcedure);
-            //var folio = pFolio.Get<string>("nuevo_folio");
-
-            //// 4) Actualiza la fila con el folio
-            //const string upd = "UPDATE incidentes SET folio=@folio WHERE id=@id;";
-            //await con.ExecuteAsync(upd, new { folio, id = newId });
-
             try
             {
                 await using var con = _factory.Create();
                 await con.OpenAsync();
+
+                TrimHelper.LimpiarEspacios(request);
 
                 var p = new DynamicParameters();
 
@@ -69,11 +41,10 @@
                 p.Add("p_referenciaOrigen", request.DatosGenerales.ReferenciaOrigen, DbType.String);
                 p.Add("p_agenciaRecibe", request.DatosGenerales.AgenciaRecibe, DbType.String);
                 p.Add("p_dependencia", request.DatosGenerales.Dependencia, DbType.Int32);
-
                 var idMotivo = request.Motivos?.FirstOrDefault()?.id_subcategoria;
                 p.Add("p_idMotivo", idMotivo, DbType.Int32);
-                // motivo
-                //p.Add("p_idMotivo", request.Motivos.id_subcategoria, DbType.Int32);
+
+
 
                 // ubicación
                 p.Add("p_estado", request.Ubicacion.Estado, DbType.String);
@@ -90,13 +61,10 @@
                 {
                     cp = cpVal;
                 }
-
                 p.Add("p_CP", (object?)cp ?? DBNull.Value, DbType.Int32);
-                //p.Add("p_CP", request.Ubicacion.CP, DbType.Int32);
 
                 p.Add("p_referencias", request.Ubicacion.Referencias, DbType.String);
                 p.Add("p_tipoUbicacion", request.Ubicacion.TipoUbicacion, DbType.String);
-
                 p.Add("p_entre_calle", request.Ubicacion.EntreCalle, DbType.String);
                 p.Add("p_y_entre_calle", request.Ubicacion.YCalle, DbType.String);
                 p.Add("p_tramo", request.Ubicacion.Tramo, DbType.String);
@@ -107,38 +75,73 @@
                     km = kmVal;
 
                 p.Add("p_kilometro", (object?)km ?? DBNull.Value, DbType.Int32);
-                //p.Add("p_kilometro", request.Ubicacion.Kilometro, DbType.String);
-
                 p.Add("p_latitud", request.Ubicacion.Latitud, DbType.Decimal);
                 p.Add("p_longitud", request.Ubicacion.LongitudCoord, DbType.Decimal);
-
-                // descripción
                 p.Add("p_descripcionHechos",
                     request.DescripcionHechos?.DescripcionHechos ?? (object)DBNull.Value,
                     DbType.String);
 
-                //p.Add("p_descripcionHechos", request.DescripcionHechos, DbType.String);
-
-                // usuario que captura
                 p.Add("p_idUsuario", 1, DbType.Int32);
 
-                // Parámetro OUT
-                p.Add("p_id", dbType: DbType.Int32, direction: ParameterDirection.Output);
 
-                
-                
 
-                p.Add("nuevo_folio", dbType: DbType.String, direction: ParameterDirection.Output, size: 20);
-                await con.ExecuteAsync("SP_GenerarFolio", p, commandType: CommandType.StoredProcedure);
-                folio = p.Get<string>("nuevo_folio"); // <-- aquí viene "20250812-5"
+
+
+                var result = await con.QueryFirstOrDefaultAsync<dynamic>(
+                "SP_InsertarIncidente", p, commandType: CommandType.StoredProcedure);
+
+                int idIncidente = 0;
+                string folioDb = string.Empty;
+
+                if (result != null)
+                {
+                    var dict = (System.Collections.Generic.IDictionary<string, object>)result;
+
+                    if (dict.TryGetValue("IdIncidente", out var idVal) && idVal != null)
+                        idIncidente = Convert.ToInt32(idVal);
+
+                    if (dict.TryGetValue("FolioGenerado", out var fVal) && fVal != null)
+                        folioDb = fVal.ToString();
+                }
+
+                var response = new IncidenteResult
+                {
+                    Exito = idIncidente != 0,
+                    ID_Incidente = idIncidente,
+                    Folio = folioDb,
+                    Mensaje = idIncidente != 0 ? "Guardado con éxito" : "No se obtuvo Id/Folio desde el SP"
+                };
+
+                return response;
+
             }
             catch (Exception e)
             {
-                folio = e.Message;
+                return new IncidenteResult
+                {
+                    Exito = false,
+                    ID_Incidente = 0,
+                    Folio = string.Empty,
+                    Mensaje = e.Message
+                };
             }
-            
-
-            return folio;
         }
+
+
+        public async Task<bool> ActualizarIncidenteAsync(System.Text.Json.JsonElement request)
+        {
+            await using var con = _factory.Create();
+            await con.OpenAsync();
+
+            var parametros = new DynamicParameters();
+            var json = request.GetRawText(); // Obtiene el JSON puro, tal cual lo recibes
+
+            parametros.Add("p_json", json, DbType.String);
+
+            await con.ExecuteAsync("SP_ActualizarIncidente_JSON", parametros, commandType: CommandType.StoredProcedure);
+            return true;
+        }
+
     }
+
 }

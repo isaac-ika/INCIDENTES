@@ -10,6 +10,8 @@ namespace ApiIncidentes.Models.Dtos
 
         //[Range(1, int.MaxValue, ErrorMessage = "Subcategoría inválida")]
         //public int? Id_Subcategoria { get; set; }
+
+        [Required(ErrorMessage = "Dependencia es obligatoria.")]
         [Range(1, int.MaxValue, ErrorMessage = "Motivo inválida")]
         public int? id_subcategoria { get; set; }
     }

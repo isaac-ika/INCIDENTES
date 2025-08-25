@@ -1,4 +1,5 @@
-﻿using ApiIncidentes.Models.Dtos;
+﻿using ApiIncidentes.Models;
+using ApiIncidentes.Models.Dtos;
 
 namespace ApiIncidentes.Repositories.Interfaces
 {
@@ -10,6 +11,15 @@ namespace ApiIncidentes.Repositories.Interfaces
         /// <summary>
         /// Inserta el incidente y retorna el folio generado.
         /// </summary>
-        Task<string> InsertarIncidenteAsync(IncidenteRequest request);
+        Task<IncidenteResult> InsertarIncidenteAsync(IncidenteRequest request);
+
+        Task<bool> ActualizarIncidenteAsync(System.Text.Json.JsonElement request);
+
+
+
     }
+
+
+
+
 }

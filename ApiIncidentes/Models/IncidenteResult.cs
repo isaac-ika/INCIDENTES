@@ -16,8 +16,13 @@
         public string Folio { get; set; } = string.Empty;
 
         /// <summary>
-        /// Mensaje adicional (por ejemplo “Guardado con éxito” o detalle de error).
+        /// Mensaje adicional  “Guardado con éxito” .
         /// </summary>
         public string Mensaje { get; set; } = string.Empty;
+
+        /// <summary>
+        /// Id_Incidente generado por la base de datos.
+        /// </summary>
+        public int ID_Incidente { get; set; } = 0;
     }
 }

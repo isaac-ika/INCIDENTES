@@ -1,38 +1,90 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\",
+  "WorkspaceRootPath": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\onedrive\\desktop\\apiincidentes\\apiincidentes\\controllers\\incidentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\controllers\\incidentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\onedrive\\desktop\\apiincidentes\\apiincidentes\\repositories\\incidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\repositories\\incidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\onedrive\\desktop\\apiincidentes\\apiincidentes\\models\\dtos\\motivodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\models\\dtos\\motivodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\dtos\\motivodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\onedrive\\desktop\\apiincidentes\\apiincidentes\\models\\dtos\\incidenterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\models\\dtos\\incidenterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\dtos\\incidenterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\onedrive\\desktop\\apiincidentes\\apiincidentes\\services\\catalogosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\services\\catalogosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\repositories\\incidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\repositories\\incidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\onedrive\\desktop\\apiincidentes\\apiincidentes\\controllers\\catalogoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\controllers\\catalogoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\models\\dtos\\datosgeneralesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\dtos\\datosgeneralesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\onedrive\\desktop\\apiincidentes\\apiincidentes\\repositories\\interfaces\\iincidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\services\\incidenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\services\\incidenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\services\\interfaces\\iincidenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\services\\interfaces\\iincidenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\controllers\\incidentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\controllers\\incidentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\repositories\\interfaces\\iincidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\repositories\\interfaces\\iincidenterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\carlo\\onedrive\\desktop\\apiincidentes\\apiincidentes\\services\\interfaces\\iincidenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\services\\interfaces\\iincidenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\controllers\\catalogoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\controllers\\catalogoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\services\\catalogosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\services\\catalogosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\models\\dtos\\perveharm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\dtos\\perveharm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\repositories\\perveharmrepositorycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\repositories\\perveharmrepositorycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\repositories\\incidentedetallerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\repositories\\incidentedetallerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\controllers\\perveharmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\controllers\\perveharmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\models\\dtos\\ubicaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\dtos\\ubicaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\utils\\trimhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\utils\\trimhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\models\\dtos\\catalogoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\dtos\\catalogoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\apiincidentes.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\apiincidentes.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\models\\incidenteresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\incidenteresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|c:\\users\\izakb\\onedrive\\escritorio\\api incidentes\\apiincidentes\\apiincidentes\\models\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4AE0841-73C1-40AE-AD48-833F08A853AA}|ApiIncidentes\\ApiIncidentes.csproj|solutionrelative:apiincidentes\\models\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -45,112 +97,283 @@
           "SelectedChildIndex": 7,
           "Children": [
             {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PerVehArm.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\PerVehArm.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\Dtos\\PerVehArm.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\PerVehArm.cs",
+              "RelativeToolTip": "ApiIncidentes\\Models\\Dtos\\PerVehArm.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAA7wO4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T16:34:33.248Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PerVehArmRepositorycs.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Repositories\\PerVehArmRepositorycs.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Repositories\\PerVehArmRepositorycs.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Repositories\\PerVehArmRepositorycs.cs",
+              "RelativeToolTip": "ApiIncidentes\\Repositories\\PerVehArmRepositorycs.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAABsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T16:08:51.538Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IncidenteRequest.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\IncidenteRequest.cs",
-              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\Dtos\\IncidenteRequest.cs",
-              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\IncidenteRequest.cs",
-              "RelativeToolTip": "ApiIncidentes\\Models\\Dtos\\IncidenteRequest.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAwAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T04:29:30.632Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IIncidenteRepository.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
-              "RelativeDocumentMoniker": "ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
-              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
-              "RelativeToolTip": "ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T00:45:29.302Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "IncidenteRepository.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Repositories\\IncidenteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Repositories\\IncidenteRepository.cs",
               "RelativeDocumentMoniker": "ApiIncidentes\\Repositories\\IncidenteRepository.cs",
-              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Repositories\\IncidenteRepository.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Repositories\\IncidenteRepository.cs",
               "RelativeToolTip": "ApiIncidentes\\Repositories\\IncidenteRepository.cs",
-              "ViewState": "AgIAAIAAAAAAAAAAAAAewI0AAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAArwCsAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-12T23:27:20.309Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CatalogosController.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Controllers\\CatalogosController.cs",
-              "RelativeDocumentMoniker": "ApiIncidentes\\Controllers\\CatalogosController.cs",
-              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Controllers\\CatalogosController.cs",
-              "RelativeToolTip": "ApiIncidentes\\Controllers\\CatalogosController.cs",
-              "ViewState": "AgIAAH8AAAAAAAAAAAApwJYAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "IncidentesController.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Controllers\\IncidentesController.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Controllers\\IncidentesController.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Controllers\\IncidentesController.cs",
+              "RelativeToolTip": "ApiIncidentes\\Controllers\\IncidentesController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwDgAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T23:26:29.848Z",
+              "WhenOpened": "2025-08-18T17:49:31.229Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CatalogosService.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Services\\CatalogosService.cs",
-              "RelativeDocumentMoniker": "ApiIncidentes\\Services\\CatalogosService.cs",
-              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Services\\CatalogosService.cs",
-              "RelativeToolTip": "ApiIncidentes\\Services\\CatalogosService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "DatosGeneralesDto.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\DatosGeneralesDto.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\Dtos\\DatosGeneralesDto.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\DatosGeneralesDto.cs",
+              "RelativeToolTip": "ApiIncidentes\\Models\\Dtos\\DatosGeneralesDto.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCcAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T23:26:14.922Z",
+              "WhenOpened": "2025-08-15T20:26:03.899Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "MotivoDto.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
               "RelativeDocumentMoniker": "ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
-              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
               "RelativeToolTip": "ApiIncidentes\\Models\\Dtos\\MotivoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-12T22:45:15.722Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "IncidentesController.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Controllers\\IncidentesController.cs",
-              "RelativeDocumentMoniker": "ApiIncidentes\\Controllers\\IncidentesController.cs",
-              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Controllers\\IncidentesController.cs",
-              "RelativeToolTip": "ApiIncidentes\\Controllers\\IncidentesController.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBcAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "IncidenteRequest.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\IncidenteRequest.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\Dtos\\IncidenteRequest.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\IncidenteRequest.cs",
+              "RelativeToolTip": "ApiIncidentes\\Models\\Dtos\\IncidenteRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T22:45:10.521Z",
+              "WhenOpened": "2025-08-18T18:17:28.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CatalogosController.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Controllers\\CatalogosController.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Controllers\\CatalogosController.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Controllers\\CatalogosController.cs",
+              "RelativeToolTip": "ApiIncidentes\\Controllers\\CatalogosController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAowKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T22:43:44.182Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "IIncidenteService.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
-              "RelativeDocumentMoniker": "ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
-              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\ApiIncidentes\\ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
-              "RelativeToolTip": "ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAVAAAAAAAAAA==",
+              "Title": "IIncidenteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
+              "RelativeToolTip": "ApiIncidentes\\Repositories\\Interfaces\\IIncidenteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T23:47:56.748Z",
+              "WhenOpened": "2025-08-18T18:16:06.327Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IncidenteService.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Services\\IncidenteService.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Services\\IncidenteService.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Services\\IncidenteService.cs",
+              "RelativeToolTip": "ApiIncidentes\\Services\\IncidenteService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T18:14:19.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IIncidenteService.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
+              "RelativeToolTip": "ApiIncidentes\\Services\\Interfaces\\IIncidenteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T18:15:13.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CatalogosService.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Services\\CatalogosService.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Services\\CatalogosService.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Services\\CatalogosService.cs",
+              "RelativeToolTip": "ApiIncidentes\\Services\\CatalogosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T18:34:17.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IncidenteDetalleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Repositories\\IncidenteDetalleRepository.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Repositories\\IncidenteDetalleRepository.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Repositories\\IncidenteDetalleRepository.cs",
+              "RelativeToolTip": "ApiIncidentes\\Repositories\\IncidenteDetalleRepository.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:20:23.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UbicacionDto.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\UbicacionDto.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\Dtos\\UbicacionDto.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\UbicacionDto.cs",
+              "RelativeToolTip": "ApiIncidentes\\Models\\Dtos\\UbicacionDto.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAwFIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T16:15:48.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PerVehArmController.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Controllers\\PerVehArmController.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Controllers\\PerVehArmController.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Controllers\\PerVehArmController.cs",
+              "RelativeToolTip": "ApiIncidentes\\Controllers\\PerVehArmController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T19:55:19.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiIncidentes\\appsettings.json",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\appsettings.json",
+              "RelativeToolTip": "ApiIncidentes\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T18:34:54.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TrimHelper.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Utils\\TrimHelper.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Utils\\TrimHelper.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Utils\\TrimHelper.cs",
+              "RelativeToolTip": "ApiIncidentes\\Utils\\TrimHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:02:51.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CatalogoItem.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\CatalogoItem.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\Dtos\\CatalogoItem.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\Dtos\\CatalogoItem.cs",
+              "RelativeToolTip": "ApiIncidentes\\Models\\Dtos\\CatalogoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T22:44:06.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IncidenteResult.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\IncidenteResult.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\IncidenteResult.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\IncidenteResult.cs",
+              "RelativeToolTip": "ApiIncidentes\\Models\\IncidenteResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T17:49:41.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApiIncidentes.http",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.http",
+              "RelativeDocumentMoniker": "ApiIncidentes\\ApiIncidentes.http",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\ApiIncidentes.http",
+              "RelativeToolTip": "ApiIncidentes\\ApiIncidentes.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-18T18:34:42.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "ApiIncidentes\\Models\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\izakb\\OneDrive\\Escritorio\\API INCIDENTES\\ApiIncidentes\\ApiIncidentes\\Models\\JwtSettings.cs",
+              "RelativeToolTip": "ApiIncidentes\\Models\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T17:50:40.315Z"
             }
           ]
         }

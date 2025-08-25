@@ -762,72 +762,74 @@
   "components": {
     "schemas": {
       "ArmaItem": {
+        "required": [
+          "id_tipoArma"
+        ],
         "type": "object",
         "properties": {
-          "clasificacionArma": {
-            "pattern": "^$|^(CORTA|LARGA|BLANCA)$",
-            "type": "string",
-            "nullable": true
-          },
           "id_tipoArma": {
             "maximum": 2147483647,
             "minimum": 1,
             "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "format": "int32"
           },
           "id_marcaArma": {
-            "maximum": 2147483647,
-            "minimum": 1,
             "type": "integer",
             "format": "int32",
             "nullable": true
           },
           "id_modeloArma": {
-            "maximum": 2147483647,
-            "minimum": 1,
             "type": "integer",
             "format": "int32",
             "nullable": true
           },
           "id_calibreArma": {
-            "maximum": 2147483647,
-            "minimum": 1,
             "type": "integer",
             "format": "int32",
             "nullable": true
           },
           "observacionArma": {
-            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\\s\\.,;:\\-\\(\\)#\\/]{5,300}$",
+            "maxLength": 300,
+            "minLength": 0,
             "type": "string",
             "nullable": true
           },
           "matriculaArma": {
-            "pattern": "^$|^[A-Za-z0-9]{4,20}$",
+            "maxLength": 20,
+            "minLength": 5,
+            "pattern": "^[A-Za-z0-9]+$",
             "type": "string",
             "nullable": true
           },
           "tipoAccesorio": {
-            "pattern": "^$|^(CARTUCHOS|CARGADORES)$",
+            "pattern": "^(CARGADORES|CARTUCHOS)?$",
             "type": "string",
             "nullable": true
           },
-          "cartuchos": {
-            "maximum": 999,
-            "minimum": 0,
-            "type": "integer",
-            "format": "int32",
+          "cargadoresCantidad": {
+            "pattern": "^\\d{1,5}$",
+            "type": "string",
             "nullable": true
           },
-          "cargadores": {
-            "maximum": 999,
-            "minimum": 0,
-            "type": "integer",
-            "format": "int32",
+          "cargadoresDesc": {
+            "maxLength": 300,
+            "minLength": 0,
+            "type": "string",
             "nullable": true
           },
-          "observacionBlanca": {
-            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\\s\\.,;:\\-\\(\\)#\\/]{5,300}$",
+          "tipoAccesorio2": {
+            "pattern": "^(CARTUCHOS|CARGADORES)?$",
+            "type": "string",
+            "nullable": true
+          },
+          "cartuchosCantidad": {
+            "pattern": "^\\d{1,5}$",
+            "type": "string",
+            "nullable": true
+          },
+          "cartuchosDesc": {
+            "maxLength": 300,
+            "minLength": 0,
             "type": "string",
             "nullable": true
           }
@@ -992,8 +994,13 @@
           },
           "mensaje": {
             "type": "string",
-            "description": "Mensaje adicional (por ejemplo “Guardado con éxito” o detalle de error).",
+            "description": "Mensaje adicional  “Guardado con éxito” .",
             "nullable": true
+          },
+          "iD_Incidente": {
+            "type": "integer",
+            "description": "Id_Incidente generado por la base de datos.",
+            "format": "int32"
           }
         },
         "additionalProperties": false,
@@ -1071,71 +1078,69 @@
         "additionalProperties": false
       },
       "PersonaItem": {
+        "required": [
+          "apaterno",
+          "condicion",
+          "lesiones",
+          "sexo"
+        ],
         "type": "object",
         "properties": {
           "condicion": {
-            "pattern": "^$|^(CON VIDA|SIN VIDA)$",
-            "type": "string",
-            "nullable": true
+            "maximum": 2,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32"
           },
           "lesiones": {
-            "pattern": "^$|^(SI|NO)$",
-            "type": "string",
-            "nullable": true
+            "maximum": 1,
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32"
           },
           "apaterno": {
-            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ\\s]{2,30}$",
-            "type": "string",
-            "nullable": true
+            "maxLength": 30,
+            "minLength": 2,
+            "type": "string"
           },
           "amaterno": {
-            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ\\s]{2,30}$",
+            "maxLength": 30,
+            "minLength": 2,
             "type": "string",
             "nullable": true
           },
           "nombres": {
-            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ\\s]{2,30}$",
+            "maxLength": 30,
+            "minLength": 2,
             "type": "string",
             "nullable": true
           },
           "sexo": {
-            "pattern": "^$|^(M|F|OTRO)$",
-            "type": "string",
-            "nullable": true
+            "maximum": 3,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32"
           },
           "fechaNac": {
-            "pattern": "^$|^\\d{4}-\\d{2}-\\d{2}$",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
             "type": "string",
-            "nullable": true
-          },
-          "edad": {
-            "maximum": 150,
-            "minimum": 0,
-            "type": "integer",
-            "format": "int32",
             "nullable": true
           },
           "id_nacionalidad": {
-            "maximum": 2147483647,
-            "minimum": 1,
+            "maximum": 200,
+            "minimum": 0,
             "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "format": "int32"
           },
           "id_rolPersona": {
-            "maximum": 2147483647,
-            "minimum": 1,
+            "maximum": 100,
+            "minimum": 0,
             "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "menorEdad": {
-            "pattern": "^$|^(SI|NO)$",
-            "type": "string",
-            "nullable": true
+            "format": "int32"
           },
           "observacionesPersona": {
-            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\\s\\.,;:\\-\\(\\)#\\/]{5,300}$",
+            "maxLength": 300,
+            "minLength": 5,
             "type": "string",
             "nullable": true
           }
@@ -1290,60 +1295,55 @@
         "additionalProperties": false
       },
       "VehiculoItem": {
+        "required": [
+          "anioModeloVeh",
+          "id_submarcaVeh",
+          "id_tipoVehiculo",
+          "placa"
+        ],
         "type": "object",
         "properties": {
-          "id_claseVehiculo": {
-            "maximum": 2147483647,
-            "minimum": 1,
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
           "anioModeloVeh": {
             "maximum": 2099,
             "minimum": 1930,
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "minLength": 1,
+            "pattern": "^\\d{4}$",
+            "type": "string"
           },
           "id_tipoVehiculo": {
-            "maximum": 2147483647,
-            "minimum": 1,
+            "maximum": 99999,
+            "minimum": 0,
             "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "id_marcaVeh": {
-            "maximum": 2147483647,
-            "minimum": 1,
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "placa": {
-            "pattern": "^$|^[A-Za-z0-9]{7,10}$",
-            "type": "string",
-            "nullable": true
+            "format": "int32"
           },
           "id_submarcaVeh": {
-            "maximum": 2147483647,
-            "minimum": 1,
+            "maximum": 99999,
+            "minimum": 0,
             "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "format": "int32"
+          },
+          "placa": {
+            "maxLength": 10,
+            "minLength": 7,
+            "pattern": "^[A-Za-z0-9]+$",
+            "type": "string"
           },
           "serie": {
-            "pattern": "^$|^[A-Za-z0-9]{4,17}$",
+            "maxLength": 17,
+            "minLength": 4,
+            "pattern": "^[A-Za-z0-9]+$",
             "type": "string",
             "nullable": true
           },
           "colorVeh": {
-            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ\\s]{3,20}$",
+            "maxLength": 30,
+            "minLength": 4,
             "type": "string",
             "nullable": true
           },
           "caracteristicasVehiculo": {
-            "pattern": "^$|^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\\s\\.,;:\\-\\(\\)#\\/]{5,300}$",
+            "maxLength": 300,
+            "minLength": 5,
             "type": "string",
             "nullable": true
           }

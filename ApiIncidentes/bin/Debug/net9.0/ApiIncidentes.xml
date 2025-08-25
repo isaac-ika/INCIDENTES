@@ -91,6 +91,11 @@
             <summary>Catálogo de tipos de vehículo.</summary>
             /// <param name="idPadre">ID del tipo padre.</param>
         </member>
+        <member name="M:ApiIncidentes.Controllers.CatalogosController.ConsultarIncidente(System.String,System.Nullable{System.DateTime},System.Nullable{System.DateTime},System.Nullable{System.Int32},System.String)">
+            <summary>
+            Consulta un incidente por folio, fecha, motivo o estado 
+            </summary>
+        </member>
         <member name="M:ApiIncidentes.Controllers.IncidentesController.Crear(ApiIncidentes.Models.Dtos.IncidenteRequest)">
             <summary>Crea un incidente: guarda con SP_PrimerGuardado, genera folio y lo retorna.</summary>
         </member>
@@ -102,6 +107,26 @@
         </member>
         <member name="P:ApiIncidentes.Models.Dtos.InformacionPrincipalDto.Folio">
             <summary>Folio generado por el sistema.</summary>
+        </member>
+        <member name="T:ApiIncidentes.Models.Dtos.PerVehArmResult">
+            <summary>
+            Resultado del proceso de guardar detalle de incidente (PERSONAS.VEHICULOS Y  ARMAS).
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.Dtos.PerVehArmResult.Exito">
+            <summary>
+            Resultado del proceso de guardar datlle de un  incidente.
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.Dtos.PerVehArmResult.Mensaje">
+            <summary>
+            Mensaje adicional  “Guardado con éxito” .
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.Dtos.PerVehArmResult.Errores">
+            <summary>
+            Mensaje adicional de algun error ocurrido .
+            </summary>
         </member>
         <member name="T:ApiIncidentes.Models.IncidenteResult">
             <summary>
@@ -120,7 +145,12 @@
         </member>
         <member name="P:ApiIncidentes.Models.IncidenteResult.Mensaje">
             <summary>
-            Mensaje adicional (por ejemplo “Guardado con éxito” o detalle de error).
+            Mensaje adicional  “Guardado con éxito” .
+            </summary>
+        </member>
+        <member name="P:ApiIncidentes.Models.IncidenteResult.ID_Incidente">
+            <summary>
+            Id_Incidente generado por la base de datos.
             </summary>
         </member>
         <member name="T:ApiIncidentes.Repositories.Interfaces.IIncidenteRepository">

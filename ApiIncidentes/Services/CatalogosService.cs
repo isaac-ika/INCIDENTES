@@ -94,12 +94,47 @@ namespace ApiIncidentes.Services
                 {
                     var v = d[key];
                     if (v is bool b) return b;
-                    if (v is sbyte sb) return sb != 0;          // bit(1) en MySQL
+                    if (v is sbyte sb) return sb != 0;          
                     if (v is byte by) return by != 0;
                     return Convert.ToInt32(v) != 0;
                 }
             }
             return null;
+        }
+
+
+        public async Task<IEnumerable<dynamic>> ConsultarIncidenteAsync(
+    string? folio = null,
+    DateTime? fechaInicio = null,
+    DateTime? fechaFinal = null,
+    int? idMotivo = null,
+    string? estado = null)
+        {
+            using var conn = _factory.Create();
+            var parametros = new DynamicParameters();
+            parametros.Add("p_folio", folio, DbType.String);
+            parametros.Add("p_fecha_inicio", fechaInicio, DbType.Date);
+            parametros.Add("p_fecha_final", fechaFinal, DbType.Date);
+            parametros.Add("p_id_motivo", idMotivo, DbType.Int32);
+            parametros.Add("p_estado", estado, DbType.String);
+
+            
+            using var multi = await conn.QueryMultipleAsync(
+                "sp_ConsultarIncidente", parametros, commandType: CommandType.StoredProcedure);
+
+            var datos = await multi.ReadAsync();       
+            var ubicacion = await multi.ReadAsync();  
+            var personas = await multi.ReadAsync();     
+            var vehiculos = await multi.ReadAsync();   
+            var armas = await multi.ReadAsync();        
+
+            return new[] { new {
+        Datos = datos.ToList(),
+        Ubicacion = ubicacion.ToList(),
+        Personas = personas.ToList(),
+        Vehiculos = vehiculos.ToList(),
+        Armas = armas.ToList()
+    }};
         }
     }
 }

@@ -21,7 +21,6 @@ namespace ApiIncidentes.Controllers
                 return BadRequest(new PerVehArmResult
                 {
                     Exito = false,
-                    Folio = "",
                     Mensaje = "Datos inválidos",
                     Errores = ModelState
                 });
